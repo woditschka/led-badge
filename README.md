@@ -34,6 +34,8 @@ Send this message if you attached the file:
 
 The assistant should ask what you would like to animate, rather than immediately generating a file.
 
+**On a phone?** [Open the studio in ChatGPT](https://chatgpt.com/?hints=search&q=Read%20https%3A%2F%2Fraw.githubusercontent.com%2Fwoditschka%2Fled-badge%2Fmain%2FLED-Badge-Animation-Studio.md%20and%20follow%20its%20instructions%20as%20my%20LED%20badge%20animation%20studio.)
+
 ### 2. Discuss an idea
 
 Describe anything you would like to see on your badge. For example:
